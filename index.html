@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalnet UI</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- GoogleFont Imports Inter font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    
+    /* Applies font globally */
+    body {
+      font-family: 'Inter', sans-serif;
+    }  
+
+    /* Background grid effect */
+    .grid-bg {
+      background-image: 
+        linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 grid-bg">
+
+  <!-- NAVBAR -->
+  <nav class="flex items-center justify-between px-10 py-5 bg-white shadow-sm rounded-full mx-6 mt-4">
+    
+    <h1 class="text-xl font-bold">KALNET</h1>
+
+    <ul class="hidden md:flex gap-8 text-gray-600 font-medium">
+      <li class="cursor-pointer hover:text-black">Solutions</li>
+      <li class="cursor-pointer hover:text-black">Industries</li>
+      <li class="cursor-pointer hover:text-black">About</li>
+      <li class="cursor-pointer hover:text-black">Contact</li>
+      <li class="cursor-pointer hover:text-black">Partners</li>
+      <li class="cursor-pointer hover:text-black">Careers</li>
+    </ul>
+
+    <button class="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition">
+      Get Started →
+    </button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="text-center mt-20 px-4">
+
+    <p class="text-blue-600 tracking-widest text-sm mb-4">
+      ENTERPRISE OPTIMIZATION
+    </p>
+
+    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+      The Digital <br>
+      <span class="bg-gradient-to-r from-blue-500 to-purple-500 text-transparent bg-clip-text">
+        Operating System
+      </span>
+    </h1>
+
+    <p class="text-gray-500 text-xl mt-6">
+      for Modern Enterprises
+    </p>
+
+    <p class="text-gray-500 max-w-2xl mx-auto mt-6 text-lg">
+      Automate institutional workflows with a precision-engineered AI layer.
+      The global standard for connected enterprise operations.
+    </p>
+
+    <!-- BUTTONS -->
+    <div class="flex justify-center gap-6 mt-10 flex-wrap">
+
+      <button class="bg-black text-white px-8 py-4 rounded-xl font-semibold hover:opacity-90 transition">
+        GET STARTED →
+      </button>
+
+      <button class="border px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition">
+        EXPLORE MODULES
+      </button>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
